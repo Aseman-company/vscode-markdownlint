@@ -33,7 +33,7 @@
 	"browser": "./bundle.web",
 	"dependencies": {
 		"ignore": "5.1.8",
-		"js-yaml": "4.1.0",
+		"js-yaml": "4.1.1",
 		"jsonc-parser": "3.0.0",
 		"markdown-it-texmath": "0.9.1",
 		"markdownlint": "0.24.0",
